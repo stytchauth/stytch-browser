@@ -15,6 +15,7 @@ export const configAuthMethodMap: Record<AdminPortalB2BProducts, B2BAllowedAuthM
   oauthHubspot: 'hubspot_oauth',
   oauthSlack: 'slack_oauth',
   oauthGithub: 'github_oauth',
+  oauthClaude: 'claude_oauth',
 };
 
 export const useAllowedAuthMethods = () => {
