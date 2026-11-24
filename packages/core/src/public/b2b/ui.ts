@@ -28,6 +28,7 @@ export const B2BOAuthProviders = {
   HubSpot: 'hubspot',
   Slack: 'slack',
   GitHub: 'github',
+  Claude: 'claude',
 } as const;
 export type B2BOAuthProviders = Values<typeof B2BOAuthProviders>;
 

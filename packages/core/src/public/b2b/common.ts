@@ -90,6 +90,28 @@ export interface B2BGitHubOAuthFactor {
   sequence_order: 'PRIMARY';
 }
 
+export interface B2BClaudeOAuthFactor {
+  delivery_method: 'oauth_claude';
+  type: string;
+  last_authenticated_at: string;
+  claude_oauth_factor: {
+    id: string;
+    email_id: string;
+    provider_subject: string;
+  };
+  sequence_order: 'PRIMARY';
+}
+
+export interface B2BClaudeOAuthExchangeFactor {
+  delivery_method: 'oauth_exchange_claude';
+  type: string;
+  last_authenticated_at: string;
+  claude_oauth_exchange_factor: {
+    email_id: string;
+  };
+  sequence_order: 'PRIMARY';
+}
+
 export type B2BAuthenticationFactor =
   | B2BEmailFactor
   | B2BPhoneNumberFactor
@@ -97,7 +119,9 @@ export type B2BAuthenticationFactor =
   | B2BMicrosoftOAuthFactor
   | B2BHubSpotOAuthFactor
   | B2BSlackOAuthFactor
-  | B2BGitHubOAuthFactor;
+  | B2BGitHubOAuthFactor
+  | B2BClaudeOAuthFactor
+  | B2BClaudeOAuthExchangeFactor;
 
 export type MemberResponseCommon = ResponseCommon & {
   /**
@@ -498,6 +522,7 @@ export type B2BAllowedAuthMethods =
   | 'hubspot_oauth'
   | 'slack_oauth'
   | 'github_oauth'
+  | 'claude_oauth'
   | 'email_otp';
 
 export type B2BAllowedMFAMethods = 'sms_otp' | 'totp';
@@ -623,7 +648,7 @@ export interface Organization {
   /**
    * An array of allowed authentication methods.
    * This list is enforced when auth_methods is set to RESTRICTED.
-   * The list's accepted values are: sso, magic_link, password, google_oauth, microsoft_oauth, hubspot_oauth, slack_oauth, github_oauth, and email_otp.
+   * The list's accepted values are: sso, magic_link, password, google_oauth, microsoft_oauth, hubspot_oauth, slack_oauth, github_oauth, claude_oauth, and email_otp.
    */
   allowed_auth_methods?: B2BAllowedAuthMethods[];
   /**

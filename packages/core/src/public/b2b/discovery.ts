@@ -83,7 +83,7 @@ export type B2BDiscoveryOrganizationsCreateOptions = SessionDurationOptions & {
   /**
    * An array of authentication methods that Members are allowed to use to authenticate to the Organization.
    * This list is enforced when auth_methods is set to RESTRICTED.
-   * The accepted values are 'sso', 'magiclink', 'password', 'google_oauth', 'microsoft_oauth', 'hubspot_oauth', 'slack_oauth', and 'github_oauth'.
+   * The accepted values are 'sso', 'magiclink', 'password', 'google_oauth', 'microsoft_oauth', 'hubspot_oauth', 'slack_oauth', 'github_oauth', and 'claude_oauth'.
    */
   allowed_auth_methods?: B2BAllowedAuthMethods[];
 

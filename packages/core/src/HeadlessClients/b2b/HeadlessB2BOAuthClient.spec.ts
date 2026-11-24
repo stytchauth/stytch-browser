@@ -174,6 +174,16 @@ describe('HeadlessB2BOAuthClient', () => {
       );
     });
 
+    it('Starts the Claude flow at the Claude start URL', async () => {
+      await client.claude.start({ organization_id: 'organization-123' });
+      expectLocation(
+        'https://test.stytch.com/v1/b2b/public/oauth/claude/start?' +
+          'public_token=public-token-test-123' +
+          '&organization_id=organization-123' +
+          `&pkce_code_challenge=${MOCK_CHALLENGE}`,
+      );
+    });
+
     it('Encodes signup_redirect_url when passed in', async () => {
       await client.google.start({
         organization_id: 'organization-123',
@@ -318,6 +328,15 @@ describe('HeadlessB2BOAuthClient', () => {
       await client.google.discovery.start({});
       expectLocation(
         'https://test.stytch.com/v1/b2b/public/oauth/google/discovery/start?' +
+          'public_token=public-token-test-123' +
+          `&pkce_code_challenge=${MOCK_CHALLENGE}`,
+      );
+    });
+
+    it('Starts the Claude discovery flow at the Claude discovery start URL', async () => {
+      await client.claude.discovery.start({});
+      expectLocation(
+        'https://test.stytch.com/v1/b2b/public/oauth/claude/discovery/start?' +
           'public_token=public-token-test-123' +
           `&pkce_code_challenge=${MOCK_CHALLENGE}`,
       );
