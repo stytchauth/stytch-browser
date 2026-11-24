@@ -30,6 +30,7 @@ const oauthProvidersToAuthMethods: Record<B2BOAuthProviders, string> = {
   [B2BOAuthProviders.HubSpot]: 'hubspot_oauth',
   [B2BOAuthProviders.Slack]: 'slack_oauth',
   [B2BOAuthProviders.GitHub]: 'github_oauth',
+  [B2BOAuthProviders.Claude]: 'claude_oauth',
 };
 
 const authMethodsToProducts: Record<string, ProductId> = Object.fromEntries(

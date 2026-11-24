@@ -32,6 +32,9 @@ const providerInfo: Record<B2BOAuthProviders, OAuthProviderInfo> = {
   [B2BOAuthProviders.GitHub]: {
     messageDescriptor: msg({ id: 'oauth.continueWithGitHub', message: 'Continue with GitHub' }),
   },
+  [B2BOAuthProviders.Claude]: {
+    messageDescriptor: msg({ id: 'oauth.continueWithClaude', message: 'Continue with Claude' }),
+  },
 };
 
 export type OauthB2BButtonProps = {

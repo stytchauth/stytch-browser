@@ -328,6 +328,9 @@ msgstr "Use a backup code"
 msgid "mfaTotpEnrollment.qrAltText"
 msgstr "QR code for TOTP enrollment"
 
+msgid "oauth.continueWithClaude"
+msgstr "Continue with Claude"
+
 msgid "oauth.continueWithGitHub"
 msgstr "Continue with GitHub"
 

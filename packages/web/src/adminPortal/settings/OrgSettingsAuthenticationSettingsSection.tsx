@@ -55,6 +55,7 @@ const allowedAuthMethodsLabelMap: Record<B2BAllowedAuthMethods, string> = {
   hubspot_oauth: 'HubSpot OAuth',
   slack_oauth: 'Slack OAuth',
   github_oauth: 'GitHub OAuth',
+  claude_oauth: 'Claude OAuth',
   password: 'Password',
   email_otp: 'Email OTP',
 };

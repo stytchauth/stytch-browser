@@ -334,6 +334,9 @@ msgstr ""
 msgid "mfaTotpEnrollment.qrAltText"
 msgstr ""
 
+msgid "oauth.continueWithClaude"
+msgstr ""
+
 msgid "oauth.continueWithGitHub"
 msgstr ""
 

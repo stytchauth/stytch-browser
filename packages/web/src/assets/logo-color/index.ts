@@ -2,6 +2,7 @@ export { AmazonIcon } from './Amazon';
 export { AppleIcon } from './Apple';
 export { BinanceIcon } from './Binance';
 export { BitbucketIcon } from './Bitbucket';
+export { ClaudeIcon } from './Claude';
 export { CoinbaseIcon } from './Coinbase';
 export { DiscordIcon } from './Discord';
 export { FacebookIcon } from './Facebook';

@@ -1,4 +1,5 @@
 import {
+  ClaudeIcon,
   GithubIcon,
   GmailIcon,
   GoogleIcon,
@@ -16,6 +17,7 @@ export const oauthIcons = {
   hubspot: HubspotIcon,
   slack: SlackIcon,
   github: GithubIcon,
+  claude: ClaudeIcon,
 };
 
 export const ssoIcons = {
