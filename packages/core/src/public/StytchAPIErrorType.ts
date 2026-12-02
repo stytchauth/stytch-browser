@@ -665,6 +665,7 @@ export type StytchAPIErrorType =
   | 'session_not_mutable'
   | 'session_on_code_does_not_match_session_passed_in'
   | 'session_too_old_to_reset_password'
+  | 'shared_email_sender_not_allowed'
   | 'signature_is_incorrect_size'
   | 'signature_missing'
   | 'siwe_message_expired'
