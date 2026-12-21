@@ -198,6 +198,7 @@ export interface IHeadlessB2BOAuthClient<TProjectConfiguration extends StytchPro
   hubspot: IOAuthProvider;
   slack: IOAuthProvider;
   github: IOAuthProvider;
+  claude: IOAuthProvider;
 
   /**
    * The `authenticate` method wraps the {@link https://stytch.com/docs/b2b/api/authenticate-oauth Authenticate OAuth} API endpoint which validates the OAuth token passed in.

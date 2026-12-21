@@ -108,6 +108,7 @@ export type MessageKey =
   | "mfa.totpEntry.switchToSms"
   | "mfa.totpEntry.useBackupCode"
   | "mfaTotpEnrollment.qrAltText"
+  | "oauth.continueWithClaude"
   | "oauth.continueWithGitHub"
   | "oauth.continueWithGoogle"
   | "oauth.continueWithHubSpot"

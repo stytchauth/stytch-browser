@@ -69,6 +69,13 @@ export class HeadlessB2BOAuthClient<TProjectConfiguration extends StytchProjectC
     };
   };
 
+  claude: {
+    start: (options: OAuthStartOptions) => Promise<void>;
+    discovery: {
+      start: (options: B2BOAuthDiscoveryStartOptions) => Promise<void>;
+    };
+  };
+
   constructor(
     protected _networkClient: INetworkClient,
     protected _subscriptionService: IB2BSubscriptionService<TProjectConfiguration>,
@@ -184,6 +191,13 @@ export class HeadlessB2BOAuthClient<TProjectConfiguration extends StytchProjectC
       start: this.startOAuthFlow(B2BOAuthProviders.GitHub),
       discovery: {
         start: this.startDiscoveryOAuthFlow(B2BOAuthProviders.GitHub),
+      },
+    };
+
+    this.claude = {
+      start: this.startOAuthFlow(B2BOAuthProviders.Claude),
+      discovery: {
+        start: this.startDiscoveryOAuthFlow(B2BOAuthProviders.Claude),
       },
     };
   }

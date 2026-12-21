@@ -8,4 +8,5 @@ export enum AdminPortalB2BProducts {
   oauthHubspot = 'oauthHubspot',
   oauthSlack = 'oauthSlack',
   oauthGithub = 'oauthGithub',
+  oauthClaude = 'oauthClaude',
 }
