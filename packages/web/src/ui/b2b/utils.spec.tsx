@@ -12,7 +12,12 @@ describe('extractFromPattern', () => {
     ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug', 'test-slug'],
     ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug?foo=bar', 'test-slug'],
     ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug?foo={{slug}}', 'test-slug'],
+    ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug/', 'test-slug'],
+    ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug/login', 'test-slug'],
+    ['https://example.com/org/{{slug}}', 'https://example.com/org/test-slug#section', 'test-slug'],
+    ['https://example.com/org/{{slug}}/login', 'https://example.com/org/test-slug/login', 'test-slug'],
     ['https://example.com/org/{{slug}}', 'https://example.com/test-slug', null],
+    ['https://{{slug}}.app.example.com', 'https://test.slug_1~a.app.example.com/login', 'test.slug_1~a'],
     [
       'https://test-*-app.example.com/org/{{slug}}',
       'https://test-deployment-app.example.com/org/test-slug',

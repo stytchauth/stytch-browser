@@ -218,7 +218,8 @@ export const extractFromPattern = (pattern: string | null, href: string): string
   url.search = '';
 
   const currentUrl = url.toString().trim();
-  const regexPattern = pattern.replace(/\./g, '\\.').replace(/\*/g, '(?:[^.]+)').replace('{{slug}}', '(.+)');
+  // Slugs cannot contain / or #, so stop there to leave out a trailing slash, further path segments, and the hash
+  const regexPattern = pattern.replace(/\./g, '\\.').replace(/\*/g, '(?:[^.]+)').replace('{{slug}}', '([^/#]+)');
 
   const regex = new RegExp(regexPattern);
   const match = currentUrl.match(regex);
